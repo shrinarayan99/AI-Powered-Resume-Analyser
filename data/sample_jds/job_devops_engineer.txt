@@ -1,0 +1,28 @@
+Job Title: DevOps & Cloud Infrastructure Engineer
+Department: Platform Operations & Infrastructure
+Location: Remote
+
+About The Role:
+We are seeking an automation-focused DevOps Engineer to maintain cloud infrastructure, automate deployment pipelines, and ensure high system availability, security, and scalability.
+
+Mandatory Requirements:
+- 4+ years of professional experience in DevOps, SRE, or Systems Engineering
+- Deep operational expertise with Linux administration and Bash scripting
+- Production experience containerizing applications with Docker
+- Strong hands-on experience orchestrating workloads with Kubernetes (k8s)
+- Production experience with Infrastructure as Code (IaC) using Terraform
+- Production cloud experience with AWS (EC2, S3, RDS, IAM, VPC)
+- Bachelor's Degree in Computer Science, IT, or related technical field
+
+Preferred Qualifications:
+- Configuration management experience using Ansible
+- Infrastructure monitoring and alerting with Prometheus and Grafana
+- Proficiency in scripting and automation with Python or Go
+- Experience managing package deployments with Helm
+- Hands-on administration of CI/CD tools such as GitLab CI, Jenkins, or GitHub Actions
+- Knowledge of service mesh architectures (Istio) and Site Reliability Engineering principles
+
+Key Responsibilities:
+- Provision and manage multi-region cloud infrastructure using Terraform
+- Manage Kubernetes clusters, ingress controllers, and auto-scalers
+- Maintain zero-downtime CI/CD deployment pipelines

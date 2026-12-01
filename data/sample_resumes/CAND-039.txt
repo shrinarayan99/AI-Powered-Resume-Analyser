@@ -1,0 +1,25 @@
+CURRICULUM VITAE
+Nandini Roy
+Contact: nandini.roy@example.com | Telephone: +1 (555) 266-7065
+Location: New York, NY | Portfolio: github.com/nandini.roy
+
+OBJECTIVE
+Energetic and dedicated Junior DevOps Associate seeking to leverage 1.8 years of background in software engineering to deliver robust technological solutions. 
+
+AREAS OF EXPERTISE
+Linux, Docker, CI/CD, AWS, Bash, Git, Jenkins
+
+EMPLOYMENT HISTORY
+Junior DevOps Associate - Enterprise Solutions LLC
+Dates: 2024 to 2026
+Key Responsibilities and Achievements:
+- Spearheaded development using Linux, Docker, CI/CD, AWS.
+- Managed high-concurrency systems ensuring 99.9% uptime SLA compliance.
+- Implemented automated monitoring, logging, and error tracking pipelines.
+
+ACADEMIC QUALIFICATIONS
+Degree: Bachelor's Degree
+Major: Information Technology
+Institution: Institute of Technology
+Graduation Year: 2024
+Status: Completed

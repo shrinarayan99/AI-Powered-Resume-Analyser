@@ -1,0 +1,24 @@
+Priya Patel
+Email: priya.patel@example.com | Phone: +1 (555) 680-6155
+Profiles: linkedin.com/in/priya.patel | github.com/priya.patel
+Address: 124 Innovation Way, Tech District, CA
+
+PROFESSIONAL SUMMARY
+Results-driven Senior Java Developer with over 5.0 years of industry experience designing, building, and deploying scalable software systems. Demonstrated track record in modern software development methodologies and agile practices. Ms. Patel is highly recommended. Mother of two, active member of Women in Computing.
+
+TECHNICAL SKILLS
+- Core Technologies: Java, Spring Boot, Microservices, REST API, SQL, PostgreSQL, Docker, Kafka
+- Methodologies: Agile, Scrum, CI/CD, Code Review, Microservice Architecture
+
+WORK EXPERIENCE
+Senior Senior Java Developer | Platform Technologies Inc.
+Jan 2021 - Present (5.0 years)
+- Designed and maintained production services using Java and Spring Boot.
+- Engineered resilient APIs, reducing response latency by 28% across critical business endpoints.
+- Collaborated with engineering leads to automate builds, testing, and continuous deployment workflows.
+- Mentored junior engineers and conducted weekly architecture and code review sessions.
+
+EDUCATION
+Bachelor's Degree in Computer Science
+Galgotias University (Completed 2021)
+Grade: First Class with Distinction

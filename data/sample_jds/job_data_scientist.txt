@@ -1,0 +1,27 @@
+Job Title: Data Scientist / Machine Learning Engineer
+Department: Artificial Intelligence & Analytics
+Location: Hybrid / Remote
+
+About The Role:
+We are looking for a skilled Data Scientist to develop statistical models, machine learning algorithms, and deep neural networks. You will transform complex unstructured data into actionable predictive insights and production-grade ML pipelines.
+
+Mandatory Requirements:
+- 3+ years of practical experience in Data Science and Machine Learning
+- Advanced programming proficiency in Python
+- Hands-on experience building ML models using Scikit-Learn, Pandas, and NumPy
+- Deep Learning experience using PyTorch or TensorFlow
+- Strong foundation in SQL for complex data extraction and feature engineering
+- Master's Degree or Bachelor's Degree in Computer Science, Data Science, Statistics, or related STEM field
+
+Preferred Qualifications:
+- Specialized knowledge in Natural Language Processing (NLP) or Computer Vision
+- Hands-on experience with Hugging Face transformers and Large Language Models (LLM)
+- Experience deploying machine learning models via Docker containers on AWS or GCP
+- Familiarity with MLOps tracking tools such as MLflow or Weights & Biases
+- Understanding of A/B testing methodology and statistical hypothesis testing
+- Familiarity with distributed data processing using Apache Spark
+
+Key Responsibilities:
+- Build and evaluate predictive regression and classification pipelines
+- Perform rigorous feature engineering and cross-validation
+- Collaborate with software engineers to deploy ML microservices

@@ -1,0 +1,24 @@
+Jessica Evans
+Email: jessica.evans@example.com | Phone: +1 (555) 334-1525
+Profiles: linkedin.com/in/jessica.evans | github.com/jessica.evans
+Address: 124 Innovation Way, Tech District, CA
+
+PROFESSIONAL SUMMARY
+Results-driven Frontend Developer with over 3.5 years of industry experience designing, building, and deploying scalable software systems. Demonstrated track record in modern software development methodologies and agile practices. Ms. Evans is highly recommended. Former Girl Scouts Troop Leader.
+
+TECHNICAL SKILLS
+- Core Technologies: JavaScript, TypeScript, React, HTML5, CSS3, Redux, Tailwind CSS, Git
+- Methodologies: Agile, Scrum, CI/CD, Code Review, Microservice Architecture
+
+WORK EXPERIENCE
+Senior Frontend Developer | Platform Technologies Inc.
+Jan 2022 - Present (3.5 years)
+- Designed and maintained production services using JavaScript and TypeScript.
+- Engineered resilient APIs, reducing response latency by 28% across critical business endpoints.
+- Collaborated with engineering leads to automate builds, testing, and continuous deployment workflows.
+- Mentored junior engineers and conducted weekly architecture and code review sessions.
+
+EDUCATION
+Bachelor's Degree in Computer Science
+Galgotias University (Completed 2022)
+Grade: First Class with Distinction

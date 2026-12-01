@@ -1,0 +1,14 @@
+Pallavi Joshi
+pallavi.joshi@example.com | +1 (555) 489-5554
+GitHub: github.com/pallavi.joshi
+
+EXPERIENCE
+DevOps Engineer | TechCorp (2022 - Present)
+3.5 years of hands-on experience delivering complex software features.
+Utilized Linux, Docker, k8s, CI/CD, Terraform to build resilient platforms. 
+
+SKILLS
+Linux, Docker, k8s, CI/CD, Terraform, AWS, GitHub Actions, py, Git
+
+EDUCATION
+Bachelor's Degree in Computer Science, Completed 2022.

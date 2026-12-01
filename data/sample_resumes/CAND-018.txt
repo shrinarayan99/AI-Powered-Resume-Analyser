@@ -1,0 +1,19 @@
+Ishita Bannerjee
+ishita.bannerjee@example.com • +1 (555) 448-5552 • linkedin.com/in/ishita.bannerjee
+DOB: 14/08/1995 | Profile Picture / Photo Attached
+
+SUMMARY:
+Applied Scientist offering 5.0+ years of software development experience. 
+
+TECHNICAL COMPETENCIES:
+• py, Machine Learning, Deep Learning, PyTorch, Pandas, NumPy, SQL, Docker, AWS, MLflow
+
+RELEVANT EXPERIENCE:
+Applied Scientist | Apex Global Systems
+2021 - Present
+• Lead development of core microservices utilizing py and database layers.
+• Optimized query performance and distributed message throughput.
+• Spearheaded containerization and infrastructure automation.
+
+EDUCATION:
+• Master's Degree (Computer Science), Graduated 2021.

@@ -1,0 +1,14 @@
+Rajesh Pillai
+rajesh.pillai@example.com | +1 (555) 259-4527
+GitHub: github.com/rajesh.pillai
+
+EXPERIENCE
+Quantitative & ML Developer | TechCorp (2022 - Present)
+4.0 years of hands-on experience delivering complex software features.
+Utilized Python, Machine Learning, Scikit-Learn, Pandas, NumPy to build resilient platforms. 
+
+SKILLS
+Python, Machine Learning, Scikit-Learn, Pandas, NumPy, SQL, Time Series Analysis, Git
+
+EDUCATION
+Bachelor's Degree in Mathematics & Computing, Completed 2022.

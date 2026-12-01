@@ -1,0 +1,49 @@
+# Advanced Resume Screening with AI - Configuration
+# Galgotias University - B.Tech CSE 7th-sem Major Project
+
+app:
+  name: "Advanced Resume Screening with AI"
+  tagline: "A Fairness-Aware, Explainable, Human-in-the-Loop Framework"
+  institution: "Galgotias University, School of Computing Science and Engineering"
+  degree: "B.Tech Computer Science & Engineering (7th Semester Project)"
+  version: "1.0.0"
+
+# Scoring weights (must sum to 1.0)
+scoring:
+  default_weights:
+    w_req: 0.35      # S_req: Mandatory requirements coverage
+    w_pref: 0.15     # S_pref: Preferred qualifications coverage
+    w_sem: 0.25      # S_sem: Semantic alignment (chunk-level similarity)
+    w_exp: 0.15      # S_exp: Years of experience ratio min(1, y_r / y_j)
+    w_edu: 0.10      # S_edu: Education level ratio (1 if l_r >= l_j else l_r / l_j)
+  tau: 0.65          # Cosine similarity soft-match threshold
+  default_k: 5       # Top-K for selection rate & fairness metrics
+
+# Review band score thresholds (Validated on project synthetic test data only)
+bands:
+  strong_match_threshold: 0.75
+  potential_match_threshold: 0.50
+
+# Storage & Privacy settings
+storage:
+  uploads_dir: "data/uploads"
+  db_path: "data/resume_screening.db"
+  retention_days: 30
+  max_upload_size_mb: 10
+
+# NLP & Embedding configurations
+nlp:
+  spacy_model: "en_core_web_sm"
+  embedding_model: "all-MiniLM-L6-v2"
+  fallback_to_tfidf: true
+  min_text_length_chars: 120
+  min_word_count: 30
+
+# File paths
+paths:
+  skills_taxonomy: "data/skills_taxonomy.json"
+  sample_jds_dir: "data/sample_jds"
+  sample_resumes_dir: "data/sample_resumes"
+  fairness_pairs_dir: "data/fairness_pairs"
+  labels_path: "data/labels.csv"
+  results_dir: "results"

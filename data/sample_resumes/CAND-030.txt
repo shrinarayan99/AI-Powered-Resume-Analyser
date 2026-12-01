@@ -1,0 +1,14 @@
+Ritu Aggarwal
+ritu.aggarwal@example.com | +1 (555) 949-6925
+GitHub: github.com/ritu.aggarwal
+
+EXPERIENCE
+Frontend Engineer | TechCorp (2022 - Present)
+3.2 years of hands-on experience delivering complex software features.
+Utilized JavaScript, TypeScript, React, HTML5, CSS3 to build resilient platforms. 
+
+SKILLS
+JavaScript, TypeScript, React, HTML5, CSS3, Redux, GraphQL, Git
+
+EDUCATION
+Bachelor's Degree in Information Technology, Completed 2022.

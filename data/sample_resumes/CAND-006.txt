@@ -1,0 +1,25 @@
+CURRICULUM VITAE
+Ananya Rao
+Contact: ananya.rao@example.com | Telephone: +1 (555) 189-7912
+Location: New York, NY | Portfolio: github.com/ananya.rao
+
+OBJECTIVE
+Energetic and dedicated Java / Cloud Developer seeking to leverage 3.5 years of background in software engineering to deliver robust technological solutions. 
+
+AREAS OF EXPERTISE
+Java, Spring Boot, REST API, Docker, AWS, SQL, MySQL, GitLab CI
+
+EMPLOYMENT HISTORY
+Java / Cloud Developer - Enterprise Solutions LLC
+Dates: 2022 to 2026
+Key Responsibilities and Achievements:
+- Spearheaded development using Java, Spring Boot, REST API, Docker.
+- Managed high-concurrency systems ensuring 99.9% uptime SLA compliance.
+- Implemented automated monitoring, logging, and error tracking pipelines.
+
+ACADEMIC QUALIFICATIONS
+Degree: Bachelor's Degree
+Major: Computer Science
+Institution: Institute of Technology
+Graduation Year: 2022
+Status: Completed

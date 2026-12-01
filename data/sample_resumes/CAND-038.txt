@@ -1,0 +1,24 @@
+Akash Singhal
+Email: akash.singhal@example.com | Phone: +1 (555) 564-6977
+Profiles: linkedin.com/in/akash.singhal | github.com/akash.singhal
+Address: 124 Innovation Way, Tech District, CA
+
+PROFESSIONAL SUMMARY
+Results-driven Site Reliability Engineer with over 4.5 years of industry experience designing, building, and deploying scalable software systems. Demonstrated track record in modern software development methodologies and agile practices. 
+
+TECHNICAL SKILLS
+- Core Technologies: Linux, Docker, Kubernetes, Terraform, AWS, Prometheus, Grafana, CI/CD, Bash, Go
+- Methodologies: Agile, Scrum, CI/CD, Code Review, Microservice Architecture
+
+WORK EXPERIENCE
+Senior Site Reliability Engineer | Platform Technologies Inc.
+Jan 2021 - Present (4.5 years)
+- Designed and maintained production services using Linux and Docker.
+- Engineered resilient APIs, reducing response latency by 28% across critical business endpoints.
+- Collaborated with engineering leads to automate builds, testing, and continuous deployment workflows.
+- Mentored junior engineers and conducted weekly architecture and code review sessions.
+
+EDUCATION
+Bachelor's Degree in Computer Science
+Galgotias University (Completed 2021)
+Grade: First Class with Distinction

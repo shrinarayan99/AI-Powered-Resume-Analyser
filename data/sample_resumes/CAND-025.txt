@@ -1,0 +1,19 @@
+Siddharth Jain
+siddharth.jain@example.com • +1 (555) 926-1711 • linkedin.com/in/siddharth.jain
+DOB: 14/08/1995 | Profile Picture / Photo Attached
+
+SUMMARY:
+Frontend Developer offering 3.5+ years of software development experience. 
+
+TECHNICAL COMPETENCIES:
+• JavaScript, TypeScript, React, HTML5, CSS3, Redux, Tailwind CSS, Git, REST API
+
+RELEVANT EXPERIENCE:
+Frontend Developer | Apex Global Systems
+2022 - Present
+• Lead development of core microservices utilizing JavaScript and database layers.
+• Optimized query performance and distributed message throughput.
+• Spearheaded containerization and infrastructure automation.
+
+EDUCATION:
+• Bachelor's Degree (Computer Science), Graduated 2022.

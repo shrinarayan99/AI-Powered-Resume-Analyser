@@ -1,0 +1,14 @@
+Arjun Reddy
+arjun.reddy@example.com | +1 (555) 928-1106
+GitHub: github.com/arjun.reddy
+
+EXPERIENCE
+Data Scientist | TechCorp (2023 - Present)
+3.0 years of hands-on experience delivering complex software features.
+Utilized py, Machine Learning, Scikit-Learn, Pandas, NumPy to build resilient platforms. 
+
+SKILLS
+py, Machine Learning, Scikit-Learn, Pandas, NumPy, SQL, postgres, A/B Testing, Git
+
+EDUCATION
+Bachelor's Degree in Computer Science, Completed 2023.

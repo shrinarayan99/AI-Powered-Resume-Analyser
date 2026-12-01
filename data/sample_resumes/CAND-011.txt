@@ -1,0 +1,19 @@
+Kunal Ghosh
+kunal.ghosh@example.com • +1 (555) 674-4257 • linkedin.com/in/kunal.ghosh
+DOB: 14/08/1995 | Profile Picture / Photo Attached
+
+SUMMARY:
+Java Backend Specialist offering 2.5+ years of software development experience. 
+
+TECHNICAL COMPETENCIES:
+• Java, Spring Boot, REST API, SQL, MySQL, Docker, Git
+
+RELEVANT EXPERIENCE:
+Java Backend Specialist | Apex Global Systems
+2023 - Present
+• Lead development of core microservices utilizing Java and database layers.
+• Optimized query performance and distributed message throughput.
+• Spearheaded containerization and infrastructure automation.
+
+EDUCATION:
+• Bachelor's Degree (Computer Science), Graduated 2023.

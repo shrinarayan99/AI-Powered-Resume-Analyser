@@ -1,0 +1,19 @@
+Rohan Iyer
+rohan.iyer@example.com • +1 (555) 350-4657 • linkedin.com/in/rohan.iyer
+DOB: 14/08/1995 | Profile Picture / Photo Attached
+
+SUMMARY:
+Lead Software Architect offering 8.0+ years of software development experience. 
+
+TECHNICAL COMPETENCIES:
+• Java, Spring Boot, Microservices, REST API, SQL, PostgreSQL, Docker, Kubernetes, Kafka, AWS, Redis, Terraform
+
+RELEVANT EXPERIENCE:
+Lead Software Architect | Apex Global Systems
+2018 - Present
+• Lead development of core microservices utilizing Java and database layers.
+• Optimized query performance and distributed message throughput.
+• Spearheaded containerization and infrastructure automation.
+
+EDUCATION:
+• Master's Degree (Information Technology), Graduated 2018.

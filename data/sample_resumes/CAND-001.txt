@@ -1,0 +1,24 @@
+Aarav Sharma
+Email: aarav.sharma@example.com | Phone: +1 (555) 754-2824
+Profiles: linkedin.com/in/aarav.sharma | github.com/aarav.sharma
+Address: 124 Innovation Way, Tech District, CA
+
+PROFESSIONAL SUMMARY
+Results-driven Senior Java Developer with over 5.5 years of industry experience designing, building, and deploying scalable software systems. Demonstrated track record in modern software development methodologies and agile practices. 
+
+TECHNICAL SKILLS
+- Core Technologies: Java, spring-boot, Microservices, REST API, SQL, postgres, Docker, k8s, Kafka, Git, Redis
+- Methodologies: Agile, Scrum, CI/CD, Code Review, Microservice Architecture
+
+WORK EXPERIENCE
+Senior Senior Java Developer | Platform Technologies Inc.
+Jan 2020 - Present (5.5 years)
+- Designed and maintained production services using Java and spring-boot.
+- Engineered resilient APIs, reducing response latency by 28% across critical business endpoints.
+- Collaborated with engineering leads to automate builds, testing, and continuous deployment workflows.
+- Mentored junior engineers and conducted weekly architecture and code review sessions.
+
+EDUCATION
+Bachelor's Degree in Computer Science
+Galgotias University (Completed 2020)
+Grade: First Class with Distinction

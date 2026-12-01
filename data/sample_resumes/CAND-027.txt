@@ -1,0 +1,24 @@
+Gaurav Bose
+Email: gaurav.bose@example.com | Phone: +1 (555) 649-3045
+Profiles: linkedin.com/in/gaurav.bose | github.com/gaurav.bose
+Address: 124 Innovation Way, Tech District, CA
+
+PROFESSIONAL SUMMARY
+Results-driven Full-Stack Frontend Focus with over 4.0 years of industry experience designing, building, and deploying scalable software systems. Demonstrated track record in modern software development methodologies and agile practices. 
+
+TECHNICAL SKILLS
+- Core Technologies: JavaScript, TypeScript, React, HTML5, CSS3, Redux, Node.js, Next.js, GraphQL, Git
+- Methodologies: Agile, Scrum, CI/CD, Code Review, Microservice Architecture
+
+WORK EXPERIENCE
+Senior Full-Stack Frontend Focus | Platform Technologies Inc.
+Jan 2022 - Present (4.0 years)
+- Designed and maintained production services using JavaScript and TypeScript.
+- Engineered resilient APIs, reducing response latency by 28% across critical business endpoints.
+- Collaborated with engineering leads to automate builds, testing, and continuous deployment workflows.
+- Mentored junior engineers and conducted weekly architecture and code review sessions.
+
+EDUCATION
+Master's Degree in Computer Science
+Galgotias University (Completed 2022)
+Grade: First Class with Distinction

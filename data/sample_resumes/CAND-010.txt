@@ -1,0 +1,25 @@
+CURRICULUM VITAE
+Meera Sen
+Contact: meera.sen@example.com | Telephone: +1 (555) 716-1434
+Location: New York, NY | Portfolio: github.com/meera.sen
+
+OBJECTIVE
+Energetic and dedicated Enterprise Java Consultant seeking to leverage 5.0 years of background in software engineering to deliver robust technological solutions. 
+
+AREAS OF EXPERTISE
+Java, spring-boot, REST API, SQL, postgres, Docker, Jenkins, Git
+
+EMPLOYMENT HISTORY
+Enterprise Java Consultant - Enterprise Solutions LLC
+Dates: 2021 to 2026
+Key Responsibilities and Achievements:
+- Spearheaded development using Java, spring-boot, REST API, SQL.
+- Managed high-concurrency systems ensuring 99.9% uptime SLA compliance.
+- Implemented automated monitoring, logging, and error tracking pipelines.
+
+ACADEMIC QUALIFICATIONS
+Degree: Master's Degree
+Major: Software Engineering
+Institution: Institute of Technology
+Graduation Year: 2021
+Status: Completed

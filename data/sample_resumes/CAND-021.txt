@@ -1,0 +1,25 @@
+CURRICULUM VITAE
+Manish Tiwari
+Contact: manish.tiwari@example.com | Telephone: +1 (555) 204-2519
+Location: New York, NY | Portfolio: github.com/manish.tiwari
+
+OBJECTIVE
+Energetic and dedicated Computer Vision Engineer seeking to leverage 3.8 years of background in software engineering to deliver robust technological solutions. 
+
+AREAS OF EXPERTISE
+py, Deep Learning, PyTorch, Computer Vision, OpenCV, NumPy, Docker, SQL
+
+EMPLOYMENT HISTORY
+Computer Vision Engineer - Enterprise Solutions LLC
+Dates: 2022 to 2026
+Key Responsibilities and Achievements:
+- Spearheaded development using py, Deep Learning, PyTorch, Computer Vision.
+- Managed high-concurrency systems ensuring 99.9% uptime SLA compliance.
+- Implemented automated monitoring, logging, and error tracking pipelines.
+
+ACADEMIC QUALIFICATIONS
+Degree: Master's Degree
+Major: Computer Science
+Institution: Institute of Technology
+Graduation Year: 2022
+Status: Completed

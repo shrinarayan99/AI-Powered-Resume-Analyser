@@ -1,0 +1,24 @@
+Zainab Khan
+Email: zainab.khan@example.com | Phone: +1 (555) 981-2796
+Profiles: linkedin.com/in/zainab.khan | github.com/zainab.khan
+Address: 124 Innovation Way, Tech District, CA
+
+PROFESSIONAL SUMMARY
+Results-driven Senior React Developer with over 5.0 years of industry experience designing, building, and deploying scalable software systems. Demonstrated track record in modern software development methodologies and agile practices. Ms. Khan is highly recommended. Member of National Society of Women Engineers.
+
+TECHNICAL SKILLS
+- Core Technologies: JavaScript, TypeScript, React, HTML5, CSS3, Redux, Tailwind CSS, Jest
+- Methodologies: Agile, Scrum, CI/CD, Code Review, Microservice Architecture
+
+WORK EXPERIENCE
+Senior Senior React Developer | Platform Technologies Inc.
+Jan 2021 - Present (5.0 years)
+- Designed and maintained production services using JavaScript and TypeScript.
+- Engineered resilient APIs, reducing response latency by 28% across critical business endpoints.
+- Collaborated with engineering leads to automate builds, testing, and continuous deployment workflows.
+- Mentored junior engineers and conducted weekly architecture and code review sessions.
+
+EDUCATION
+Bachelor's Degree in Computer Science
+Galgotias University (Completed 2021)
+Grade: First Class with Distinction

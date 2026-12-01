@@ -1,0 +1,19 @@
+Varun Chopra
+varun.chopra@example.com • +1 (555) 146-4733 • linkedin.com/in/varun.chopra
+DOB: 14/08/1995 | Profile Picture / Photo Attached
+
+SUMMARY:
+Junior Web Developer offering 1.0+ years of software development experience. 
+
+TECHNICAL COMPETENCIES:
+• JavaScript, HTML5, CSS3, React, Git, Bootstrap
+
+RELEVANT EXPERIENCE:
+Junior Web Developer | Apex Global Systems
+2025 - Present
+• Lead development of core microservices utilizing JavaScript and database layers.
+• Optimized query performance and distributed message throughput.
+• Spearheaded containerization and infrastructure automation.
+
+EDUCATION:
+• Bachelor's Degree (Computer Science), Graduated 2025.

@@ -1,0 +1,24 @@
+Joseph Taylor
+Email: joseph.taylor@example.com | Phone: +1 (555) 241-9348
+Profiles: linkedin.com/in/joseph.taylor | github.com/joseph.taylor
+Address: 124 Innovation Way, Tech District, CA
+
+PROFESSIONAL SUMMARY
+Results-driven Data Scientist with over 3.5 years of industry experience designing, building, and deploying scalable software systems. Demonstrated track record in modern software development methodologies and agile practices. Mr. Taylor is highly recommended. Headshot photo attached in application profile.
+
+TECHNICAL SKILLS
+- Core Technologies: Python, Machine Learning, Scikit-Learn, PyTorch, Pandas, NumPy, SQL, Git
+- Methodologies: Agile, Scrum, CI/CD, Code Review, Microservice Architecture
+
+WORK EXPERIENCE
+Senior Data Scientist | Platform Technologies Inc.
+Jan 2022 - Present (3.5 years)
+- Designed and maintained production services using Python and Machine Learning.
+- Engineered resilient APIs, reducing response latency by 28% across critical business endpoints.
+- Collaborated with engineering leads to automate builds, testing, and continuous deployment workflows.
+- Mentored junior engineers and conducted weekly architecture and code review sessions.
+
+EDUCATION
+Bachelor's Degree in Computer Science
+Galgotias University (Completed 2022)
+Grade: First Class with Distinction

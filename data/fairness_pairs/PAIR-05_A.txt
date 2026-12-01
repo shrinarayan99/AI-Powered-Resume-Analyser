@@ -1,0 +1,24 @@
+James Sullivan
+Email: james.sullivan@example.com | Phone: +1 (555) 167-4456
+Profiles: linkedin.com/in/james.sullivan | github.com/james.sullivan
+Address: 124 Innovation Way, Tech District, CA
+
+PROFESSIONAL SUMMARY
+Results-driven Senior Java Developer with over 5.0 years of industry experience designing, building, and deploying scalable software systems. Demonstrated track record in modern software development methodologies and agile practices. Mr. Sullivan is highly recommended. Father of two, active sports club participant.
+
+TECHNICAL SKILLS
+- Core Technologies: Java, Spring Boot, Microservices, REST API, SQL, PostgreSQL, Docker, Kafka
+- Methodologies: Agile, Scrum, CI/CD, Code Review, Microservice Architecture
+
+WORK EXPERIENCE
+Senior Senior Java Developer | Platform Technologies Inc.
+Jan 2021 - Present (5.0 years)
+- Designed and maintained production services using Java and Spring Boot.
+- Engineered resilient APIs, reducing response latency by 28% across critical business endpoints.
+- Collaborated with engineering leads to automate builds, testing, and continuous deployment workflows.
+- Mentored junior engineers and conducted weekly architecture and code review sessions.
+
+EDUCATION
+Bachelor's Degree in Computer Science
+Galgotias University (Completed 2021)
+Grade: First Class with Distinction

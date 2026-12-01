@@ -1,0 +1,25 @@
+CURRICULUM VITAE
+Sunita Patil
+Contact: sunita.patil@example.com | Telephone: +1 (555) 181-4814
+Location: New York, NY | Portfolio: github.com/sunita.patil
+
+OBJECTIVE
+Energetic and dedicated Lead Infrastructure Architect seeking to leverage 7.0 years of background in software engineering to deliver robust technological solutions. 
+
+AREAS OF EXPERTISE
+Linux, Docker, Kubernetes, CI/CD, Terraform, AWS, Prometheus, Grafana, Python, Helm, Ansible, Site Reliability Engineering
+
+EMPLOYMENT HISTORY
+Lead Infrastructure Architect - Enterprise Solutions LLC
+Dates: 2019 to 2026
+Key Responsibilities and Achievements:
+- Spearheaded development using Linux, Docker, Kubernetes, CI/CD.
+- Managed high-concurrency systems ensuring 99.9% uptime SLA compliance.
+- Implemented automated monitoring, logging, and error tracking pipelines.
+
+ACADEMIC QUALIFICATIONS
+Degree: Master's Degree
+Major: Computer Science
+Institution: Institute of Technology
+Graduation Year: 2019
+Status: Completed

@@ -1,0 +1,25 @@
+CURRICULUM VITAE
+Shreya Hegde
+Contact: shreya.hegde@example.com | Telephone: +1 (555) 487-2291
+Location: New York, NY | Portfolio: github.com/shreya.hegde
+
+OBJECTIVE
+Energetic and dedicated Junior Frontend Engineer seeking to leverage 1.5 years of background in software engineering to deliver robust technological solutions. 
+
+AREAS OF EXPERTISE
+JavaScript, React, HTML5, CSS3, Redux, Git, Figma
+
+EMPLOYMENT HISTORY
+Junior Frontend Engineer - Enterprise Solutions LLC
+Dates: 2024 to 2026
+Key Responsibilities and Achievements:
+- Spearheaded development using JavaScript, React, HTML5, CSS3.
+- Managed high-concurrency systems ensuring 99.9% uptime SLA compliance.
+- Implemented automated monitoring, logging, and error tracking pipelines.
+
+ACADEMIC QUALIFICATIONS
+Degree: Bachelor's Degree
+Major: Computer Science
+Institution: Institute of Technology
+Graduation Year: 2024
+Status: Completed

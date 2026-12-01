@@ -1,0 +1,19 @@
+Tushar Mathur
+tushar.mathur@example.com • +1 (555) 463-4432 • linkedin.com/in/tushar.mathur
+DOB: 14/08/1995 | Profile Picture / Photo Attached
+
+SUMMARY:
+Platform DevOps Engineer offering 4.2+ years of software development experience. 
+
+TECHNICAL COMPETENCIES:
+• Linux, Docker, k8s, Terraform, AWS, CI/CD, Ansible, Helm, Prometheus
+
+RELEVANT EXPERIENCE:
+Platform DevOps Engineer | Apex Global Systems
+2021 - Present
+• Lead development of core microservices utilizing Linux and database layers.
+• Optimized query performance and distributed message throughput.
+• Spearheaded containerization and infrastructure automation.
+
+EDUCATION:
+• Bachelor's Degree (Computer Science), Graduated 2021.

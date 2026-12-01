@@ -1,0 +1,19 @@
+Ananya Das
+ananya.das@example.com • +1 (555) 489-2584 • linkedin.com/in/ananya.das
+DOB: 14/08/1995 | Profile Picture / Photo Attached
+
+SUMMARY:
+Junior Machine Learning Engineer offering 1.2+ years of software development experience. 
+
+TECHNICAL COMPETENCIES:
+• Python, Machine Learning, Scikit-Learn, Pandas, NumPy, SQL, Git
+
+RELEVANT EXPERIENCE:
+Junior Machine Learning Engineer | Apex Global Systems
+2024 - Present
+• Lead development of core microservices utilizing Python and database layers.
+• Optimized query performance and distributed message throughput.
+• Spearheaded containerization and infrastructure automation.
+
+EDUCATION:
+• Bachelor's Degree (Computer Science), Graduated 2024.

@@ -1,0 +1,14 @@
+Sneha Kulkarni
+sneha.kulkarni@example.com | +1 (555) 847-8527
+GitHub: github.com/sneha.kulkarni
+
+EXPERIENCE
+React Web Developer | TechCorp (2023 - Present)
+3.0 years of hands-on experience delivering complex software features.
+Utilized JS, reactjs, HTML5, CSS3, Redux to build resilient platforms. 
+
+SKILLS
+JS, reactjs, HTML5, CSS3, Redux, TypeScript, Bootstrap, Git
+
+EDUCATION
+Bachelor's Degree in Computer Science, Completed 2023.

@@ -1,0 +1,14 @@
+Neha Gupta
+neha.gupta@example.com | +1 (555) 242-2679
+GitHub: github.com/neha.gupta
+
+EXPERIENCE
+Software Engineer - Backend | TechCorp (2022 - Present)
+3.2 years of hands-on experience delivering complex software features.
+Utilized Java, spring-boot, REST API, SQL, postgres to build resilient platforms. 
+
+SKILLS
+Java, spring-boot, REST API, SQL, postgres, Docker, Git, Maven
+
+EDUCATION
+Bachelor's Degree in Computer Science, Completed 2022.

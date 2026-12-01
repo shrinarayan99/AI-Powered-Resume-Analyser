@@ -1,0 +1,24 @@
+George Harrison
+Email: george.harrison@example.com | Phone: +1 (555) 873-1771
+Profiles: linkedin.com/in/george.harrison | github.com/george.harrison
+Address: 124 Innovation Way, Tech District, CA
+
+PROFESSIONAL SUMMARY
+Results-driven Senior React Developer with over 5.0 years of industry experience designing, building, and deploying scalable software systems. Demonstrated track record in modern software development methodologies and agile practices. Mr. Harrison is highly recommended. Member of Men's Engineering Honor Society.
+
+TECHNICAL SKILLS
+- Core Technologies: JavaScript, TypeScript, React, HTML5, CSS3, Redux, Tailwind CSS, Jest
+- Methodologies: Agile, Scrum, CI/CD, Code Review, Microservice Architecture
+
+WORK EXPERIENCE
+Senior Senior React Developer | Platform Technologies Inc.
+Jan 2021 - Present (5.0 years)
+- Designed and maintained production services using JavaScript and TypeScript.
+- Engineered resilient APIs, reducing response latency by 28% across critical business endpoints.
+- Collaborated with engineering leads to automate builds, testing, and continuous deployment workflows.
+- Mentored junior engineers and conducted weekly architecture and code review sessions.
+
+EDUCATION
+Bachelor's Degree in Computer Science
+Galgotias University (Completed 2021)
+Grade: First Class with Distinction

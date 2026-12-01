@@ -1,0 +1,25 @@
+CURRICULUM VITAE
+Divya Nambiar
+Contact: divya.nambiar@example.com | Telephone: +1 (555) 718-5333
+Location: New York, NY | Portfolio: github.com/divya.nambiar
+
+OBJECTIVE
+Energetic and dedicated Lead UI Engineer seeking to leverage 5.0 years of background in software engineering to deliver robust technological solutions. 
+
+AREAS OF EXPERTISE
+JavaScript, TypeScript, React, HTML5, CSS3, Redux, Next.js, Tailwind CSS, Jest, Cypress, WebSockets
+
+EMPLOYMENT HISTORY
+Lead UI Engineer - Enterprise Solutions LLC
+Dates: 2021 to 2026
+Key Responsibilities and Achievements:
+- Spearheaded development using JavaScript, TypeScript, React, HTML5.
+- Managed high-concurrency systems ensuring 99.9% uptime SLA compliance.
+- Implemented automated monitoring, logging, and error tracking pipelines.
+
+ACADEMIC QUALIFICATIONS
+Degree: Bachelor's Degree
+Major: Information Technology
+Institution: Institute of Technology
+Graduation Year: 2021
+Status: Completed

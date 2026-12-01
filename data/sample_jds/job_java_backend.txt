@@ -1,0 +1,28 @@
+Job Title: Senior Java Backend Engineer
+Department: Enterprise Platform Engineering
+Location: Hybrid / Remote
+
+About The Role:
+We are seeking an experienced Java Backend Engineer to design, build, and scale resilient microservices and distributed transaction systems. You will collaborate with cross-functional teams to architect high-throughput backend APIs and database schemas.
+
+Mandatory Requirements:
+- 4+ years of professional experience in backend software development
+- Strong proficiency in Java (Java 11 / Java 17) and Core Java concepts
+- Hands-on experience developing microservices with Spring Boot and Spring Framework
+- Proven track record designing RESTful APIs and REST API microservices
+- Proficiency with SQL and relational databases (PostgreSQL or MySQL)
+- Solid experience containerizing applications using Docker
+- Bachelor's Degree in Computer Science, Information Technology, or related engineering discipline
+
+Preferred Qualifications:
+- Experience with container orchestration using Kubernetes (k8s)
+- Experience with distributed event streaming platforms such as Apache Kafka
+- Familiarity with cloud infrastructure on AWS or Microsoft Azure
+- Experience with in-memory caching solutions like Redis
+- Understanding of CI/CD automation pipelines using GitHub Actions or Jenkins
+- Familiarity with NoSQL databases such as MongoDB
+
+Key Responsibilities:
+- Design fault-tolerant REST APIs handling millions of daily requests
+- Implement database migration scripts, queries, and connection pools
+- Participate in code reviews, technical architecture sessions, and sprint ceremonies

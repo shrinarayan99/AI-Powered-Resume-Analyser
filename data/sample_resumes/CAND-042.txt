@@ -1,0 +1,24 @@
+Sanjay Kulkarni
+Email: sanjay.kulkarni@example.com | Phone: +1 (555) 818-2169
+Profiles: linkedin.com/in/sanjay.kulkarni | github.com/sanjay.kulkarni
+Address: 124 Innovation Way, Tech District, CA
+
+PROFESSIONAL SUMMARY
+Results-driven Senior DevOps Consultant with over 6.0 years of industry experience designing, building, and deploying scalable software systems. Demonstrated track record in modern software development methodologies and agile practices. 
+
+TECHNICAL SKILLS
+- Core Technologies: Linux, Docker, Kubernetes, CI/CD, Terraform, AWS, Ansible, Prometheus, Helm
+- Methodologies: Agile, Scrum, CI/CD, Code Review, Microservice Architecture
+
+WORK EXPERIENCE
+Senior Senior DevOps Consultant | Platform Technologies Inc.
+Jan 2020 - Present (6.0 years)
+- Designed and maintained production services using Linux and Docker.
+- Engineered resilient APIs, reducing response latency by 28% across critical business endpoints.
+- Collaborated with engineering leads to automate builds, testing, and continuous deployment workflows.
+- Mentored junior engineers and conducted weekly architecture and code review sessions.
+
+EDUCATION
+Bachelor's Degree in Computer Science
+Galgotias University (Completed 2020)
+Grade: First Class with Distinction

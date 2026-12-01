@@ -1,0 +1,19 @@
+Nikhil Saxena
+nikhil.saxena@example.com • +1 (555) 665-5803 • linkedin.com/in/nikhil.saxena
+DOB: 14/08/1995 | Profile Picture / Photo Attached
+
+SUMMARY:
+Web UI Specialist offering 4.5+ years of software development experience. 
+
+TECHNICAL COMPETENCIES:
+• JS, TypeScript, reactjs, HTML5, CSS3, Redux, Next.js, Tailwind CSS, Jest
+
+RELEVANT EXPERIENCE:
+Web UI Specialist | Apex Global Systems
+2021 - Present
+• Lead development of core microservices utilizing JS and database layers.
+• Optimized query performance and distributed message throughput.
+• Spearheaded containerization and infrastructure automation.
+
+EDUCATION:
+• Bachelor's Degree (Computer Science), Graduated 2021.

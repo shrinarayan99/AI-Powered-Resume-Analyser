@@ -1,0 +1,19 @@
+Simran Kaur
+simran.kaur@example.com • +1 (555) 559-5557 • linkedin.com/in/simran.kaur
+DOB: 14/08/1995 | Profile Picture / Photo Attached
+
+SUMMARY:
+Machine Learning Engineer offering 3.5+ years of software development experience. 
+
+TECHNICAL COMPETENCIES:
+• Python, Machine Learning, Deep Learning, TensorFlow, Scikit-Learn, Pandas, NumPy, SQL, Docker, Computer Vision
+
+RELEVANT EXPERIENCE:
+Machine Learning Engineer | Apex Global Systems
+2022 - Present
+• Lead development of core microservices utilizing Python and database layers.
+• Optimized query performance and distributed message throughput.
+• Spearheaded containerization and infrastructure automation.
+
+EDUCATION:
+• Master's Degree (Artificial Intelligence), Graduated 2022.

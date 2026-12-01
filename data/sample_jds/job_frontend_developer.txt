@@ -1,0 +1,27 @@
+Job Title: Senior Frontend Developer
+Department: Web Application Engineering
+Location: Remote
+
+About The Role:
+We are looking for a passionate Senior Frontend Developer to create intuitive, accessible, and high-performance user interfaces for our flagship web SaaS platforms.
+
+Mandatory Requirements:
+- 3+ years of professional front-end web development experience
+- Mastery of modern JavaScript (ES6+) and TypeScript
+- Deep commercial experience building web applications with React
+- Solid expertise in semantic HTML5, modern CSS3, and responsive web design
+- Experience with state management libraries like Redux or Context API
+- Bachelor's Degree in Computer Science or equivalent practical experience
+
+Preferred Qualifications:
+- Experience with modern React frameworks like Next.js
+- Proficiency in utility-first CSS using Tailwind CSS
+- Experience writing automated front-end tests using Jest, React Testing Library, or Cypress
+- Experience consuming GraphQL endpoints and WebSockets for real-time updates
+- Strong collaboration with UI/UX designers using Figma
+- Understanding of web performance optimization and Core Web Vitals
+
+Key Responsibilities:
+- Build reusable UI component libraries following design system guidelines
+- Optimize client-side rendering performance and load times
+- Collaborate closely with backend engineers on API contracts

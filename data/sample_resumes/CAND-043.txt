@@ -1,0 +1,25 @@
+CURRICULUM VITAE
+Geeta Solanki
+Contact: geeta.solanki@example.com | Telephone: +1 (555) 723-3803
+Location: New York, NY | Portfolio: github.com/geeta.solanki
+
+OBJECTIVE
+Energetic and dedicated DevOps & Cloud Specialist seeking to leverage 4.0 years of background in software engineering to deliver robust technological solutions. 
+
+AREAS OF EXPERTISE
+Linux, Docker, k8s, Terraform, AWS, CI/CD, Jenkins, py
+
+EMPLOYMENT HISTORY
+DevOps & Cloud Specialist - Enterprise Solutions LLC
+Dates: 2022 to 2026
+Key Responsibilities and Achievements:
+- Spearheaded development using Linux, Docker, k8s, Terraform.
+- Managed high-concurrency systems ensuring 99.9% uptime SLA compliance.
+- Implemented automated monitoring, logging, and error tracking pipelines.
+
+ACADEMIC QUALIFICATIONS
+Degree: Bachelor's Degree
+Major: Information Technology
+Institution: Institute of Technology
+Graduation Year: 2022
+Status: Completed

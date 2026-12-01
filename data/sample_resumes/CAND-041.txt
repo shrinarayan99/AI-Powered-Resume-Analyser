@@ -1,0 +1,14 @@
+Archana Bhatt
+archana.bhatt@example.com | +1 (555) 786-5374
+GitHub: github.com/archana.bhatt
+
+EXPERIENCE
+Cloud Automation Engineer | TechCorp (2022 - Present)
+3.8 years of hands-on experience delivering complex software features.
+Utilized Linux, Docker, Kubernetes, CI/CD, Terraform to build resilient platforms. 
+
+SKILLS
+Linux, Docker, Kubernetes, CI/CD, Terraform, AWS, Python, GitHub Actions, Grafana
+
+EDUCATION
+Master's Degree in Computer Science, Completed 2022.

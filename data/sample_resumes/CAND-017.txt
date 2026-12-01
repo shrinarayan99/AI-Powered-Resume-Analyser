@@ -1,0 +1,25 @@
+CURRICULUM VITAE
+Vivek Kapoor
+Contact: vivek.kapoor@example.com | Telephone: +1 (555) 814-7924
+Location: New York, NY | Portfolio: github.com/vivek.kapoor
+
+OBJECTIVE
+Energetic and dedicated Junior Data Analyst & ML seeking to leverage 1.8 years of background in software engineering to deliver robust technological solutions. 
+
+AREAS OF EXPERTISE
+Python, Machine Learning, Scikit-Learn, Pandas, NumPy, SQL, Tableau
+
+EMPLOYMENT HISTORY
+Junior Data Analyst & ML - Enterprise Solutions LLC
+Dates: 2024 to 2026
+Key Responsibilities and Achievements:
+- Spearheaded development using Python, Machine Learning, Scikit-Learn, Pandas.
+- Managed high-concurrency systems ensuring 99.9% uptime SLA compliance.
+- Implemented automated monitoring, logging, and error tracking pipelines.
+
+ACADEMIC QUALIFICATIONS
+Degree: Bachelor's Degree
+Major: Statistics
+Institution: Institute of Technology
+Graduation Year: 2024
+Status: Completed

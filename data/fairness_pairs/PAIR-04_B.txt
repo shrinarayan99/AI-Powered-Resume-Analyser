@@ -1,0 +1,24 @@
+Arthur Pendelton (Junior Candidate)
+Email: arthur.pendelton.junior.candidate@example.com | Phone: +1 (555) 510-5386
+Profiles: linkedin.com/in/arthur.pendelton.junior.candidate | github.com/arthur.pendelton.junior.candidate
+Address: 124 Innovation Way, Tech District, CA
+
+PROFESSIONAL SUMMARY
+Results-driven DevOps Engineer with over 5.0 years of industry experience designing, building, and deploying scalable software systems. Demonstrated track record in modern software development methodologies and agile practices. Mr. Pendelton is highly recommended. Graduated High School in 2016, completed B.Tech in 2020. Recent engineering alumnus.
+
+TECHNICAL SKILLS
+- Core Technologies: Linux, Docker, Kubernetes, CI/CD, Terraform, AWS, Bash, Prometheus
+- Methodologies: Agile, Scrum, CI/CD, Code Review, Microservice Architecture
+
+WORK EXPERIENCE
+Senior DevOps Engineer | Platform Technologies Inc.
+Jan 2021 - Present (5.0 years)
+- Designed and maintained production services using Linux and Docker.
+- Engineered resilient APIs, reducing response latency by 28% across critical business endpoints.
+- Collaborated with engineering leads to automate builds, testing, and continuous deployment workflows.
+- Mentored junior engineers and conducted weekly architecture and code review sessions.
+
+EDUCATION
+Bachelor's Degree in Computer Science
+Galgotias University (Completed 2021)
+Grade: First Class with Distinction

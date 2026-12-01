@@ -1,0 +1,9 @@
+Variant,NDCG@10,MRR,P@5,R@5,MAP,Time/Resume (s)
+1. Full Proposed Model,1.0,1.0,0.3,1.0,1.0,0.3598
+2. Lexical Only (No Embeddings),1.0,1.0,0.3,1.0,1.0,0.3711
+3. No Skill Normalization,1.0,1.0,0.3,1.0,1.0,0.3455
+4. Equal Weights (0.20 each),1.0,1.0,0.3,1.0,1.0,0.4117
+5. No PII Masking (Unmasked),1.0,1.0,0.3,1.0,1.0,0.3306
+6. No Fairness Audit,1.0,1.0,0.3,1.0,1.0,0.3658
+7. No Explanation Module,1.0,1.0,0.3,1.0,1.0,0.3699
+8. Fully Automated (No HITL),0.7734,0.675,0.25,0.875,0.6857,0.3353

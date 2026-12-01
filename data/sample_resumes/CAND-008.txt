@@ -1,0 +1,14 @@
+Kavita Joshi
+kavita.joshi@example.com | +1 (555) 195-4582
+GitHub: github.com/kavita.joshi
+
+EXPERIENCE
+Backend Developer (Spring) | TechCorp (2022 - Present)
+4.0 years of hands-on experience delivering complex software features.
+Utilized Java, Spring Boot, Microservices, REST API, SQL to build resilient platforms. 
+
+SKILLS
+Java, Spring Boot, Microservices, REST API, SQL, Docker, Redis, Git
+
+EDUCATION
+Bachelor's Degree in Computer Science, Completed 2022.

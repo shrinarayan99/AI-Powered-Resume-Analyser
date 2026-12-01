@@ -1,0 +1,19 @@
+Pranav Dixit
+pranav.dixit@example.com • +1 (555) 646-5010 • linkedin.com/in/pranav.dixit
+DOB: 14/08/1995 | Profile Picture / Photo Attached
+
+SUMMARY:
+Junior Systems Engineer offering 1.5+ years of software development experience. 
+
+TECHNICAL COMPETENCIES:
+• Linux, Docker, Bash, CI/CD, Git, AWS
+
+RELEVANT EXPERIENCE:
+Junior Systems Engineer | Apex Global Systems
+2024 - Present
+• Lead development of core microservices utilizing Linux and database layers.
+• Optimized query performance and distributed message throughput.
+• Spearheaded containerization and infrastructure automation.
+
+EDUCATION:
+• Bachelor's Degree (Computer Science), Graduated 2024.

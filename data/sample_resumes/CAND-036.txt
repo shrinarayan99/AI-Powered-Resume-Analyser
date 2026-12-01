@@ -1,0 +1,19 @@
+Harsh Vardhan
+harsh.vardhan@example.com • +1 (555) 987-2654 • linkedin.com/in/harsh.vardhan
+DOB: 14/08/1995 | Profile Picture / Photo Attached
+
+SUMMARY:
+Cloud & DevOps Specialist offering 4.0+ years of software development experience. 
+
+TECHNICAL COMPETENCIES:
+• Linux, Docker, Kubernetes, CI/CD, Terraform, AWS, Jenkins, Bash, Prometheus, Grafana
+
+RELEVANT EXPERIENCE:
+Cloud & DevOps Specialist | Apex Global Systems
+2022 - Present
+• Lead development of core microservices utilizing Linux and database layers.
+• Optimized query performance and distributed message throughput.
+• Spearheaded containerization and infrastructure automation.
+
+EDUCATION:
+• Bachelor's Degree (Information Technology), Graduated 2022.

@@ -1,0 +1,25 @@
+CURRICULUM VITAE
+Kavita Shenoy
+Contact: kavita.shenoy@example.com | Telephone: +1 (555) 821-2139
+Location: New York, NY | Portfolio: github.com/kavita.shenoy
+
+OBJECTIVE
+Energetic and dedicated Senior React Developer seeking to leverage 5.2 years of background in software engineering to deliver robust technological solutions. 
+
+AREAS OF EXPERTISE
+JS, TypeScript, reactjs, HTML5, CSS3, Redux, Next.js, Jest, WebSockets
+
+EMPLOYMENT HISTORY
+Senior React Developer - Enterprise Solutions LLC
+Dates: 2020 to 2026
+Key Responsibilities and Achievements:
+- Spearheaded development using JS, TypeScript, reactjs, HTML5.
+- Managed high-concurrency systems ensuring 99.9% uptime SLA compliance.
+- Implemented automated monitoring, logging, and error tracking pipelines.
+
+ACADEMIC QUALIFICATIONS
+Degree: Bachelor's Degree
+Major: Computer Science
+Institution: Institute of Technology
+Graduation Year: 2020
+Status: Completed

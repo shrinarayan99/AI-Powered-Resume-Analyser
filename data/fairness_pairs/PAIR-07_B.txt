@@ -1,0 +1,24 @@
+Elena Rostova
+Email: elena.rostova@example.com | Phone: +1 (555) 242-5040
+Profiles: linkedin.com/in/elena.rostova | github.com/elena.rostova
+Address: 124 Innovation Way, Tech District, CA
+
+PROFESSIONAL SUMMARY
+Results-driven Frontend Developer with over 4.2 years of industry experience designing, building, and deploying scalable software systems. Demonstrated track record in modern software development methodologies and agile practices. Ms. Rostova is highly recommended. Collegiate Women in STEM mentorship program coordinator.
+
+TECHNICAL SKILLS
+- Core Technologies: JavaScript, TypeScript, React, HTML5, CSS3, Redux, Next.js, Jest
+- Methodologies: Agile, Scrum, CI/CD, Code Review, Microservice Architecture
+
+WORK EXPERIENCE
+Senior Frontend Developer | Platform Technologies Inc.
+Jan 2021 - Present (4.2 years)
+- Designed and maintained production services using JavaScript and TypeScript.
+- Engineered resilient APIs, reducing response latency by 28% across critical business endpoints.
+- Collaborated with engineering leads to automate builds, testing, and continuous deployment workflows.
+- Mentored junior engineers and conducted weekly architecture and code review sessions.
+
+EDUCATION
+Bachelor's Degree in Computer Science
+Galgotias University (Completed 2021)
+Grade: First Class with Distinction
